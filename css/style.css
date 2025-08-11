@@ -1,0 +1,258 @@
+/* ====== Reset and Fonts ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background: #fff;
+  color: #333;
+}
+
+/* ====== Header / Navbar ====== */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: #fff;
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ff4c24;
+  text-decoration: none;
+}
+
+.navbar {
+  display: flex;
+  list-style: none;
+}
+
+.navbar li {
+  margin: 0 10px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  padding: 8px 15px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #ff4c24;
+}
+
+/* ====== Menu Icon (Mobile) ====== */
+#menu-icon {
+  font-size: 28px;
+  color: #333;
+  display: none;
+  cursor: pointer;
+}
+
+/* ====== Home Section ====== */
+section {
+  padding: 80px 10%;
+}
+
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.home-text {
+  max-width: 500px;
+}
+
+.home-text h1 {
+  font-size: 3rem;
+  color: #ff4c24;
+}
+
+.home-text h2 {
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+.home-img img {
+  max-width: 450px;
+  border-radius: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff4c24;
+  color: #fff;
+  padding: 10px 25px;
+  margin-top: 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e8431c;
+}
+
+/* ====== About Section ====== */
+.about {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.about-img img {
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+.about-text {
+  flex: 1;
+  padding-left: 30px;
+}
+
+/* ====== Menu Section ====== */
+.menu-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  flex: 1 1 300px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+}
+
+.box-img img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.box h2 {
+  color: #ff4c24;
+  margin: 10px 0 5px;
+}
+
+/* ====== Services Section ====== */
+.service-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.s-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  flex: 1 1 300px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.s-box img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* ====== Call to Action ====== */
+.cta {
+  background: #ff4c24;
+  color: #fff;
+  text-align: center;
+  padding: 50px 10%;
+  border-radius: 10px;
+}
+
+.cta a {
+  background: #fff;
+  color: #ff4c24;
+}
+
+/* ====== Footer ====== */
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 50px 10%;
+}
+
+.footer h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer ul {
+  list-style: none;
+}
+
+.footer ul li {
+  margin: 5px 0;
+}
+
+.footer ul li a {
+  color: #bbb;
+  text-decoration: none;
+}
+
+.footer ul li a:hover {
+  color: #fff;
+}
+
+.social a {
+  display: inline-block;
+  margin: 0 5px;
+  color: #ff4c24;
+  font-size: 20px;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  #menu-icon {
+    display: block;
+  }
+  .navbar {
+    position: absolute;
+    top: 80px;
+    right: -100%;
+    background: #fff;
+    flex-direction: column;
+    width: 200px;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .navbar.active {
+    right: 10px;
+  }
+  .navbar li {
+    margin: 15px 0;
+  }
+  .home, .about {
+    flex-direction: column;
+    text-align: center;
+  }
+}
